@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creeksianger.github.io/shader-cache-cleaner-tool-detects-and-removes/sitemap.xml

@@ -1,0 +1,17 @@
+shader-cache-cleaner-tool-detects
+shader-cache
+cache-cleaner
+shader-cache-cleaner
+cleaner-tool-detects
+detects-and-removes
+corrupted-caches
+caches-scan
+caches-fix
+caches-checklist
+caches-history
+caches-report
+caches-search
+shader-cache-cleaner-windows
+shader-cache-cleaner-tool
+shader-cache-cleaner-stutter-fix
+shader-cache-cleaner-crash-fix
